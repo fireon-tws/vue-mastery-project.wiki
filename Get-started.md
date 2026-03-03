@@ -8,3 +8,10 @@
 
 ## Setup tailwind css
 `npm install tailwindcss @tailwindcss/vite`
+
+
+## Finally
+`npm install`
+`npm run dev`
+
+<img width="2003" height="1152" alt="image" src="https://github.com/user-attachments/assets/bdf13ffd-7402-48ca-86ec-8c4e0be14563" />
