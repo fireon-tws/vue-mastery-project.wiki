@@ -1,5 +1,3 @@
-# Get started
-
 ## Setup vue project, with vite, pinia, vue-router
 
 `npm create vue@latest`
